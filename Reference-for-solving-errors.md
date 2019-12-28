@@ -24,3 +24,6 @@ flaticon : http://www.flaticon.com/
 icons8 : https://icons8.com/web-app/new-icons/all
 
 iconarchive : http://www.iconarchive.com/
+
+### string to json
+https://bitsoul.tistory.com/4
