@@ -1,3 +1,6 @@
+### what is the fragment
+https://webnautes.tistory.com/1089
+
 ### list view in fragment
 https://recipes4dev.tistory.com/63
 
