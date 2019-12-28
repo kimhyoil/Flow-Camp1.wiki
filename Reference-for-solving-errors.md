@@ -7,7 +7,7 @@ https://hashcode.co.kr/questions/2151/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93
 ### Relative Layout
 https://recipes4dev.tistory.com/126
 
-### intent in ListView
+### image trasfer from list view to detail view
 https://bitsoul.tistory.com/95
 
 ### free icon
