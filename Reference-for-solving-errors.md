@@ -49,3 +49,6 @@ can not solve -> read/write data in file
 intent: only possible transfer data from activity/fragment to 'activity'
 
 json/txt in assets can read only not write 
+
+### json object array sort
+https://stackoverflow.com/questions/19543862/how-can-i-sort-a-jsonarray-in-java
