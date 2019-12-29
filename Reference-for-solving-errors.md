@@ -39,3 +39,13 @@ https://destiny738.tistory.com/560
 
 ### Android UI RGB table
 https://griper.tistory.com/entry/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-UI-RRGGBB-%EC%83%89%EC%83%81%ED%91%9C
+
+### android file in/out (특정 경로에의 파일만 in/out 가능)
+https://ywook.tistory.com/19
+
+### data transfer from fragment in activity to another activity
+can not solve -> read/write data in file
+
+intent: only possible transfer data from activity/fragment to 'activity'
+
+json/txt in assets can read only not write 
