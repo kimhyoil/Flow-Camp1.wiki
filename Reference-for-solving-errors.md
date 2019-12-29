@@ -33,3 +33,6 @@ https://bitsoul.tistory.com/4
 
 ### add Action bar in Fragment
 http://youknow-yoonho.blogspot.com/2017/01/android-fragment-actionbar-item.html
+
+### Android UI RGB table
+https://griper.tistory.com/entry/%EC%95%88%EB%93%9C%EB%A1%9C%EC%9D%B4%EB%93%9C-UI-RRGGBB-%EC%83%89%EC%83%81%ED%91%9C
