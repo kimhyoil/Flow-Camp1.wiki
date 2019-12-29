@@ -30,3 +30,6 @@ iconarchive : http://www.iconarchive.com/
 
 ### string to json
 https://bitsoul.tistory.com/4
+
+### add Action bar in Fragment
+http://youknow-yoonho.blogspot.com/2017/01/android-fragment-actionbar-item.html
