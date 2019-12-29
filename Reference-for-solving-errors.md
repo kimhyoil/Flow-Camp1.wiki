@@ -52,3 +52,6 @@ json/txt in assets can read only not write
 
 ### json object array sort
 https://stackoverflow.com/questions/19543862/how-can-i-sort-a-jsonarray-in-java
+
+### data transfer each activities using onActivityResult&startActivityForResult
+https://blog.gibsonkim.dev/4
