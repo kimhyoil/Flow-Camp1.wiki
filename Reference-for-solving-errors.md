@@ -46,7 +46,7 @@ https://ywook.tistory.com/19
 ### data transfer from fragment in activity to another activity
 can not solve -> read/write data in file
 
-* solution: another activity -> activity that has fragment
+-> solution: another activity -> activity that has fragment
 
 intent: only possible transfer data from activity/fragment to 'activity'
 
