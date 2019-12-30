@@ -46,6 +46,13 @@ https://blog.gibsonkim.dev/4
 ### some activities finish
 https://neoroid.tistory.com/201
 
+### update list view in fragment  
+call startActivityForResult() in fragment
+
+call onActivityResult() in activity
+
+(if getActivity().startActivityForResult() execute -> in parent activity, onActivityResult() execute)
+
 ### free icon
 google provide icons
 
