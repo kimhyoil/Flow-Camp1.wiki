@@ -57,3 +57,6 @@ https://stackoverflow.com/questions/19543862/how-can-i-sort-a-jsonarray-in-java
 
 ### data transfer each activities using onActivityResult&startActivityForResult
 https://blog.gibsonkim.dev/4
+
+### some activities finish
+https://neoroid.tistory.com/201
