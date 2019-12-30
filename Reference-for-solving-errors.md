@@ -13,21 +13,6 @@ https://recipes4dev.tistory.com/126
 ### image trasfer from list view to detail view
 https://bitsoul.tistory.com/95
 
-### free icon
-google provide icons
-
-icon : https://design.google.com/icons/
-
-guide : http://google.github.io/material-design-icons/
-
-free icon for using only personally
-
-flaticon : http://www.flaticon.com/
-
-icons8 : https://icons8.com/web-app/new-icons/all
-
-iconarchive : http://www.iconarchive.com/
-
 ### string to json
 https://bitsoul.tistory.com/4
 
@@ -60,3 +45,18 @@ https://blog.gibsonkim.dev/4
 
 ### some activities finish
 https://neoroid.tistory.com/201
+
+### free icon
+google provide icons
+
+icon : https://design.google.com/icons/
+
+guide : http://google.github.io/material-design-icons/
+
+free icon for using only personally
+
+flaticon : http://www.flaticon.com/
+
+icons8 : https://icons8.com/web-app/new-icons/all
+
+iconarchive : http://www.iconarchive.com/
