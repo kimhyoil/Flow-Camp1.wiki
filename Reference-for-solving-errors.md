@@ -53,6 +53,11 @@ call onActivityResult() in activity
 
 (if getActivity().startActivityForResult() execute -> in parent activity, onActivityResult() execute)
 
+### bitmap <-> String(json)
+string -> byte : https://stackoverflow.com/questions/6684665/java-byte-array-to-string-to-byte-array
+
+byte -> string : Arrays.getString(str)
+
 ### free icon
 google provide icons
 
